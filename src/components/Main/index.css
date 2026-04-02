@@ -1,0 +1,16 @@
+/* ADD THIS TO YOUR EXISTING App.css - AFTER all current styles */
+
+.appointment-card {
+  background: rgba(255, 255, 255, 0.95);
+  margin: 15px 0;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  border-left: 4px solid #667eea;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.appointment-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+}
